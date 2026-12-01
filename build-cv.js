@@ -104,8 +104,8 @@ const children = [
   bullet('Presented technology investment cases directly to the private equity board.'),
 
   ...role('Head of IT Business Systems, Europe', 'International Game Technology (IGT)', 'Aug 2004 – Nov 2007', 'NYSE-listed gaming machine and systems maker; £8 million regional IT budget.'),
-  bullet('Led enterprise systems across European operations, keeping systems, standards and priorities aligned with IGT’s US teams in Reno, Nevada, and Las Vegas.'),
-  bullet('Maintained Sarbanes-Oxley compliance and supported systems integration after the WagerWorks acquisition.'),
+  bullet('Led European enterprise systems in line with IGT’s US teams in Reno and Las Vegas; upgraded Oracle E-Business Suite to R12 and the database from 10g to 11g for Barcrest Games (UK).'),
+  bullet('Maintained Sarbanes-Oxley compliance and integrated systems after the WagerWorks acquisition.'),
 
   ...role('IT Programme Director, Bowman Conversion', 'General Dynamics UK / MOD DE&S', 'May 2002 – Aug 2004', null),
   bullet('Built the programme’s IT from the ground up on a major UK defence communications programme, delivering ahead of operational deadlines.'),
